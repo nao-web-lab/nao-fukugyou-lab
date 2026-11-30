@@ -1,6 +1,20 @@
 {
-  "updated": "2026-11-30 03:03",
+  "updated": "2026-12-01 07:48",
   "items": [
+    {
+      "date": "2026-11-30",
+      "title": "労働基準関係法令違反に係る公表事案",
+      "url": "https://www.mhlw.go.jp/kinkyu/151106.html",
+      "source": "厚生労働省",
+      "topic": "work"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "その他,つみたて投資枠対象商品届出一覧及びつみたて投資枠対象商品の概要を更新しました。",
+      "url": "https://www.fsa.go.jp/policy/nisa2/products/index.html",
+      "source": "金融庁",
+      "topic": "money"
+    },
     {
       "date": "2026-11-27",
       "title": "無登録で暗号資産交換業を行う者（BeyonBank）に対する警告書の発出について公表しました。",
@@ -86,13 +100,6 @@
       "topic": "work"
     },
     {
-      "date": "2026-11-16",
-      "title": "その他,つみたて投資枠対象商品届出一覧及びつみたて投資枠対象商品の概要を更新しました。",
-      "url": "https://www.fsa.go.jp/policy/nisa2/products/index.html",
-      "source": "金融庁",
-      "topic": "money"
-    },
-    {
       "date": "2026-11-10",
       "title": "「無登録業者との取引は要注意！！～ 無登録業者との取引は高リスク ～」のページを更新しました。",
       "url": "https://www.fsa.go.jp/ordinary/chuui/highrisk.html",
@@ -117,13 +124,6 @@
       "date": "2026-10-30",
       "title": "中央最低賃金審議会 (目安に関する小委員会)",
       "url": "https://www.mhlw.go.jp/stf/shingi/shingi-tingin_127941.html",
-      "source": "厚生労働省",
-      "topic": "work"
-    },
-    {
-      "date": "2026-10-30",
-      "title": "労働基準関係法令違反に係る公表事案",
-      "url": "https://www.mhlw.go.jp/kinkyu/151106.html",
       "source": "厚生労働省",
       "topic": "work"
     },
