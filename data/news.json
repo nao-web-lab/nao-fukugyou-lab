@@ -1,12 +1,33 @@
 {
-  "updated": "2026-12-25 01:41",
+  "updated": "2026-12-25 11:17",
   "items": [
+    {
+      "date": "2026-12-25",
+      "title": "詐欺的な事業の破綻により多数の消費者に深刻な財産被害を及ぼす悪質商法に係る対策として、早期警戒情報を公表しました。",
+      "url": "https://www.caa.go.jp/notice/entry/048676/",
+      "source": "消費者庁",
+      "topic": "caution"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "利益金等の支払いを約束し、海外アパートメントの運用等に関する投資を勧誘して出資させるも、利益金等の返金期日等が過ぎても返金等に応じな...",
+      "url": "https://www.caa.go.jp/notice/entry/048630/",
+      "source": "消費者庁",
+      "topic": "caution"
+    },
     {
       "date": "2026-12-24",
       "title": "労働基準法における「労働者」に関する研究会 第７回資料",
       "url": "https://www.mhlw.go.jp/stf/newpage_76119.html",
       "source": "厚生労働省",
       "topic": "work"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "その他,無登録で金融商品取引業を行う者の名称等について更新しました。",
+      "url": "https://www.fsa.go.jp/ordinary/chuui/mutouroku.html",
+      "source": "金融庁",
+      "topic": "caution"
     },
     {
       "date": "2026-12-24",
@@ -140,13 +161,6 @@
       "url": "https://www.fsa.go.jp/ifiar/20261127.html",
       "source": "金融庁",
       "topic": "money"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "その他,無登録で金融商品取引業を行う者の名称等について更新しました。",
-      "url": "https://www.fsa.go.jp/ordinary/chuui/mutouroku.html",
-      "source": "金融庁",
-      "topic": "caution"
     },
     {
       "date": "2026-11-25",
